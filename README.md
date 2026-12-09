@@ -15,3 +15,4 @@
 - [0x02](./0x02-ES6_classes) : Classes and Metroprogramming.
 - [0x03](./0x03-ES6_data_manipulation) : Map, filter and reduce.
 - [0x04](./0x04-TypeScript) : Types, Interfaces, Classes, Functions.
+Start of Short specialization projects.
